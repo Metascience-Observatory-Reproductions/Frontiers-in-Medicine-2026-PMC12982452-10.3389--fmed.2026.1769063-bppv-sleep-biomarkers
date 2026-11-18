@@ -24,6 +24,8 @@ What the paper says about these people (Materials and methods, *Study design and
 ## Finding
 
 ```python
+import numpy as np
+
 np.random.seed(42)
 for group in ("BPPV", "Control"):
     age  = np.clip(np.random.normal(53.47, 11.26, 268), 18, 85)      # Control: normal(52.88, 10.94)
